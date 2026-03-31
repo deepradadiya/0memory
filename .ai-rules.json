@@ -1,0 +1,13 @@
+{
+  "rules": [
+    {
+      "type": "no-db-insert",
+      "enabled": true
+    },
+    {
+      "type": "protect-file",
+      "pattern": "routes.ts",
+      "enabled": true
+    }
+  ]
+}
